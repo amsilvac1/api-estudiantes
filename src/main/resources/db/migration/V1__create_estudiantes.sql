@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS estudiantes (
+    id BIGSERIAL PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100) NOT NULL,
+    correo VARCHAR(150) NOT NULL UNIQUE,
+    carrera VARCHAR(120) NOT NULL,
+    semestre INTEGER NOT NULL
+);
